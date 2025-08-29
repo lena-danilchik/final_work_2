@@ -58,3 +58,22 @@ sudo apt-get install mysql-server
 systemctl status mysql
 
 ![2_2](2_2.png)
+
+*Задание 4:*
+
+Скачиваем пакет для установки:
+
+wget https://dev.mysql.com/get/Downloads/Connector-J/mysql-connector-j_8.0.32-1ubuntu22.04_all.deb
+
+Устанавливаем пакет mysql-connector-j_8.0.32-1ubuntu22.04_all.deb:
+
+sudo dpkg - i mysql-connector-j_8.0.32-1ubuntu22.04_all.deb
+
+Удаляем пакет и его сопутствующие пакеты:
+
+sudo dpkg -r mysql-connector-j
+
+sudo apt-get autoremove
+
+![2_3](2_3.png)
+
