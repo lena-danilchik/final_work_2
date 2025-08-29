@@ -77,3 +77,7 @@ sudo apt-get autoremove
 
 ![2_3](2_3.png)
 
+*Задание 5:*
+
+![2_4](2_4.png)
+
